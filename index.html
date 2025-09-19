@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StreakPs GTPS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: white;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      padding: 30px 20px;
+      background: #1c1c1c;
+      box-shadow: 0 0 15px rgba(0,0,0,0.7);
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      background: linear-gradient(90deg, red, orange, yellow, green, cyan, blue, violet);
+      -webkit-background-clip: text;
+      color: transparent;
+      animation: rgb 3s linear infinite;
+    }
+
+    @keyframes rgb {
+      0% { filter: hue-rotate(0deg); }
+      100% { filter: hue-rotate(360deg); }
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .status {
+      margin: 20px 0;
+      padding: 15px;
+      border-radius: 10px;
+      background: #222;
+      display: inline-block;
+      font-size: 1.2rem;
+    }
+
+    .online {
+      color: #4caf50;
+      font-weight: bold;
+    }
+
+    a {
+      display: block;
+      margin: 10px 0;
+      padding: 12px;
+      text-decoration: none;
+      border-radius: 8px;
+      background: #333;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      background: #555;
+    }
+
+    pre {
+      text-align: left;
+      background: #111;
+      padding: 15px;
+      border-radius: 10px;
+      overflow-x: auto;
+      color: #00ff99;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      background: #4caf50;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>StreakPs</h1>
+  </header>
+
+  <div class="container">
+    <p>
+      Selamat datang di <b>Streak GTPS</b>.  
+      Nikmati pengalaman Growtopia Private Server dengan fitur lengkap, stabil, dan pastinya seru dimainkan bersama teman-temanmu.
+    </p>
+
+    <div class="status">
+      Status Server: <span class="online">🟢 ONLINE</span>
+    </div>
+
+    <h2>Download VHost & Tools</h2>
+    <a href="https://www.mediafire.com/file/ltk351atea4byke/powertunnel-2-6-3.apk/file" target="_blank">📥 Download VHost (PowerTunnel)</a>
+    <a href="https://www.mediafire.com/file/tvt65zxdai9c8nl/Virtual_HOSTS_%28SFILE.MOBI%29.apk/file" target="_blank">📥 Download Ptunel</a>
+
+    <h2>Copy Windows Host</h2>
+    <pre id="hostText">
+91.134.85.13 growtopia1.com
+91.134.85.13 growtopia2.com
+91.134.85.13 www.growtopia1.com
+91.134.85.13 www.growtopia2.com
+    </pre>
+    <button onclick="copyHost()">📋 Copy Hosts</button>
+  </div>
+
+  <script>
+    function copyHost() {
+      const text = document.getElementById("hostText").innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        alert("✅ Hosts berhasil disalin!");
+      });
+    }
+  </script>
+</body>
+</html>
